@@ -17,7 +17,7 @@
         "husky": "^9.1.7",
         "lint-staged": "^15.2.10",
         "mongodb": "^6.11.0",
-        "mongoose": "^8.8.4",
+        "mongoose": "^8.24.10",
         "note_app": "file:",
         "prettier": "^3.4.2"
     },
